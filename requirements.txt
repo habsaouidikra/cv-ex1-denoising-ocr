@@ -1,0 +1,5 @@
+numpy
+opencv-python-headless
+matplotlib
+pytesseract
+# + the Tesseract OCR engine itself (system install, see README)
